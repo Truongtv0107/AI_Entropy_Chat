@@ -1,0 +1,16 @@
+KÍCH HOẠT OPENAI API
+
+1. Mở file .env ở thư mục gốc CHATBOT_CTY (thư mục cha của docs).
+2. Dán API key vào dòng:
+   OPENAI_API_KEY=sk-...
+3. Đổi:
+   TEST_MODE=false
+4. Mở PowerShell tại thư mục CHATBOT_CTY và chạy:
+   python app.py index
+   python app.py serve
+5. Mở http://127.0.0.1:8787/health để kiểm tra máy chủ.
+
+Giữ AUTO_SEND=false trong thời gian thử. Chỉ đổi thành true sau khi đã thay dữ liệu mẫu,
+đặt DATA_APPROVED=true và cấu hình Pancake Page ID/Token.
+
+Không gửi API key qua chat, không chụp màn hình key và không đưa file .env lên Git.

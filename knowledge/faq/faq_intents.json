@@ -1,0 +1,566 @@
+{
+  "version": "1.0",
+  "language": "vi",
+  "intents": [
+    {
+      "intent": "greeting",
+      "category": "mở đầu",
+      "route": "static",
+      "priority": "normal",
+      "answer_template": "Dạ, em chào anh/chị ạ! Anh/chị đang tìm laptop cho nhu cầu gì và ngân sách khoảng bao nhiêu ạ?",
+      "examples": [
+        "xin chào",
+        "hi shop",
+        "alo shop",
+        "chào em",
+        "shop ơi"
+      ]
+    },
+    {
+      "intent": "thanks",
+      "category": "mở đầu",
+      "route": "static",
+      "priority": "normal",
+      "answer_template": "Dạ, em cảm ơn anh/chị ạ. Khi cần tư vấn thêm, anh/chị cứ nhắn em nhé.",
+      "examples": [
+        "cảm ơn shop",
+        "thank you",
+        "thanks em",
+        "ok cảm ơn",
+        "cảm ơn nhiều"
+      ]
+    },
+    {
+      "intent": "goodbye",
+      "category": "mở đầu",
+      "route": "static",
+      "priority": "normal",
+      "answer_template": "Dạ, em cảm ơn anh/chị đã quan tâm. Chúc anh/chị một ngày tốt lành ạ!",
+      "examples": [
+        "tạm biệt",
+        "bye shop",
+        "hẹn gặp lại",
+        "thôi nhé",
+        "mình đi đây"
+      ]
+    },
+    {
+      "intent": "consult_budget",
+      "category": "tư vấn",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "có máy 3 triệu không",
+        "tầm 5tr có laptop nào",
+        "ngân sách 7 triệu tư vấn giúp",
+        "dưới 10tr mua máy gì",
+        "máy khoảng 12 triệu"
+      ]
+    },
+    {
+      "intent": "consult_office",
+      "category": "tư vấn",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "máy làm văn phòng",
+        "laptop dùng word excel",
+        "laptop kế toán",
+        "máy cho dân văn phòng",
+        "laptop làm việc cơ bản"
+      ]
+    },
+    {
+      "intent": "consult_student",
+      "category": "tư vấn",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "laptop cho sinh viên",
+        "máy cho học sinh",
+        "laptop học online",
+        "máy học zoom",
+        "laptop cho con đi học"
+      ]
+    },
+    {
+      "intent": "consult_programming",
+      "category": "tư vấn",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "máy học lập trình",
+        "laptop để code",
+        "máy cho dev",
+        "laptop chạy vscode",
+        "máy học công nghệ thông tin"
+      ]
+    },
+    {
+      "intent": "consult_design",
+      "category": "tư vấn",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "máy thiết kế đồ họa",
+        "laptop chạy photoshop",
+        "máy chạy autocad",
+        "laptop dựng video",
+        "máy chạy illustrator"
+      ]
+    },
+    {
+      "intent": "consult_gaming",
+      "category": "tư vấn",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "máy chơi game",
+        "laptop chơi valorant",
+        "máy chơi liên minh",
+        "laptop chơi fc online",
+        "máy chạy pubg"
+      ]
+    },
+    {
+      "intent": "consult_low_price",
+      "category": "tư vấn",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "máy rẻ nhất",
+        "laptop giá thấp nhất",
+        "có máy giá rẻ không",
+        "mẫu nào tiết kiệm nhất",
+        "cần máy càng rẻ càng tốt"
+      ]
+    },
+    {
+      "intent": "price_check",
+      "category": "sản phẩm",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "con này bao nhiêu tiền",
+        "giá mã LAP-005",
+        "máy i3 6100u giá bao nhiêu",
+        "cho xin giá laptop này",
+        "giá chốt là bao nhiêu"
+      ]
+    },
+    {
+      "intent": "stock_check",
+      "category": "sản phẩm",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "máy này còn hàng không",
+        "còn LAP-005 không",
+        "còn sẵn mấy chiếc",
+        "shop còn con i5 này chứ",
+        "máy đó còn tồn không"
+      ]
+    },
+    {
+      "intent": "specification",
+      "category": "sản phẩm",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "cho mình xem cấu hình",
+        "máy này ram bao nhiêu",
+        "ổ cứng máy này mấy gb",
+        "cpu con này là gì",
+        "gpu laptop này ra sao"
+      ]
+    },
+    {
+      "intent": "availability_other",
+      "category": "sản phẩm",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "còn màu khác không",
+        "có máy cấu hình tương tự không",
+        "có bản ram 16g không",
+        "có ổ 512 không",
+        "có mẫu khác không"
+      ]
+    },
+    {
+      "intent": "photos",
+      "category": "sản phẩm",
+      "route": "media",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "gửi ảnh máy",
+        "cho xem hình thật",
+        "có ảnh laptop này không",
+        "gửi vài tấm ảnh",
+        "cho mình xem video máy"
+      ]
+    },
+    {
+      "intent": "condition",
+      "category": "sản phẩm",
+      "route": "handoff",
+      "priority": "normal",
+      "answer_template": "Dạ, tình trạng thực tế của máy cần nhân viên kiểm tra theo đúng mã và số máy. Anh/chị cho em xin mã sản phẩm để em chuyển kiểm tra ạ.",
+      "examples": [
+        "máy mới hay cũ",
+        "máy có bị lỗi gì không",
+        "pin còn bao nhiêu phần trăm",
+        "ngoại hình có xước không",
+        "máy có zin không"
+      ]
+    },
+    {
+      "intent": "compare_models",
+      "category": "sản phẩm",
+      "route": "catalog",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "so sánh hai máy",
+        "con nào mạnh hơn",
+        "i3 với i5 nên chọn gì",
+        "so sánh LAP-003 và LAP-005",
+        "máy nào đáng mua hơn"
+      ]
+    },
+    {
+      "intent": "performance",
+      "category": "sản phẩm",
+      "route": "handoff",
+      "priority": "normal",
+      "answer_template": "Dạ, để đánh giá máy chạy được phần mềm hoặc game cụ thể, anh/chị cho em tên phần mềm/game, phiên bản và mã máy ạ. Em sẽ chuyển kiểm tra khi chưa có dữ liệu xác nhận.",
+      "examples": [
+        "máy này chơi game mượt không",
+        "có chạy được autocad không",
+        "laptop này dựng phim được không",
+        "con này chiến valorant ổn chứ",
+        "máy có bị giật lag không"
+      ]
+    },
+    {
+      "intent": "warranty",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "bảo hành bao lâu",
+        "bảo hành thế nào",
+        "máy có bảo hành không",
+        "thời hạn bảo hành mấy tháng",
+        "bên mình bảo hành gì"
+      ]
+    },
+    {
+      "intent": "warranty_scope",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "bảo hành pin không",
+        "bảo hành màn hình không",
+        "bảo hành main không",
+        "lỗi nào được bảo hành",
+        "bảo hành gồm những gì"
+      ]
+    },
+    {
+      "intent": "returns",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "có đổi trả không",
+        "đổi máy trong mấy ngày",
+        "không ưng có trả được không",
+        "chính sách đổi trả ra sao",
+        "máy lỗi có đổi được không"
+      ]
+    },
+    {
+      "intent": "shipping",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "có giao hàng không",
+        "shop có ship tỉnh không",
+        "ship về Hà Nội được không",
+        "có giao tận nơi không",
+        "shop giao qua đơn vị nào"
+      ]
+    },
+    {
+      "intent": "shipping_fee",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "phí ship bao nhiêu",
+        "giao hàng có mất phí không",
+        "ship về tỉnh hết bao nhiêu",
+        "có freeship không",
+        "tiền vận chuyển tính sao"
+      ]
+    },
+    {
+      "intent": "shipping_time",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "giao trong mấy ngày",
+        "bao lâu nhận được máy",
+        "khi nào có hàng",
+        "ship mất mấy hôm",
+        "đặt hôm nay mai nhận được không"
+      ]
+    },
+    {
+      "intent": "payment",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "thanh toán như nào",
+        "có thanh toán khi nhận hàng không",
+        "được chuyển khoản không",
+        "có nhận tiền mặt không",
+        "hình thức thanh toán"
+      ]
+    },
+    {
+      "intent": "installments",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "có trả góp không",
+        "mua trả góp được chứ",
+        "trả góp cần giấy tờ gì",
+        "lãi suất trả góp bao nhiêu",
+        "có hỗ trợ trả góp 0 phần trăm không"
+      ]
+    },
+    {
+      "intent": "deposit",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "có cần cọc không",
+        "đặt cọc bao nhiêu",
+        "không cọc có giao không",
+        "tiền cọc có hoàn không",
+        "cọc giữ máy thế nào"
+      ]
+    },
+    {
+      "intent": "promotion",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "có giảm giá không",
+        "đang khuyến mãi gì",
+        "có ưu đãi sinh viên không",
+        "có tặng chuột không",
+        "có giảm thêm không"
+      ]
+    },
+    {
+      "intent": "invoice",
+      "category": "chính sách",
+      "route": "policy",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "có xuất hóa đơn không",
+        "xuất hóa đơn VAT được không",
+        "có phiếu mua hàng không",
+        "có hóa đơn điện tử không",
+        "mua công ty có hóa đơn chứ"
+      ]
+    },
+    {
+      "intent": "store_address",
+      "category": "cửa hàng",
+      "route": "handoff",
+      "priority": "normal",
+      "answer_template": "Dạ, địa chỉ cửa hàng chưa được xác nhận trong dữ liệu chatbot. Em sẽ chuyển nhân viên gửi thông tin chính xác cho anh/chị ạ.",
+      "examples": [
+        "shop ở đâu",
+        "địa chỉ cửa hàng",
+        "mình tới xem máy ở đâu",
+        "cửa hàng tại Hà Nội à",
+        "cho xin địa chỉ shop"
+      ]
+    },
+    {
+      "intent": "opening_hours",
+      "category": "cửa hàng",
+      "route": "handoff",
+      "priority": "normal",
+      "answer_template": "Dạ, thời gian mở cửa chưa được cập nhật trong dữ liệu chatbot. Em sẽ chuyển nhân viên xác nhận giúp anh/chị ạ.",
+      "examples": [
+        "mấy giờ mở cửa",
+        "shop làm đến mấy giờ",
+        "chủ nhật có mở không",
+        "giờ hoạt động là gì",
+        "tối có bán không"
+      ]
+    },
+    {
+      "intent": "place_order",
+      "category": "chốt đơn",
+      "route": "order",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "mình chốt máy này",
+        "lấy con LAP-005",
+        "lên đơn giúp mình",
+        "mình mua i3 6100u",
+        "chốt đơn luôn"
+      ]
+    },
+    {
+      "intent": "give_phone",
+      "category": "chốt đơn",
+      "route": "order",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "số điện thoại của mình là 0901234567",
+        "sđt nhận hàng 0912345678",
+        "liên hệ số 0987654321",
+        "gọi tôi qua 0934567890",
+        "đây là số của mình 0971234567"
+      ]
+    },
+    {
+      "intent": "give_address",
+      "category": "chốt đơn",
+      "route": "order",
+      "priority": "normal",
+      "answer_template": "",
+      "examples": [
+        "giao về 12 Nguyễn Trãi Hà Nội",
+        "địa chỉ nhà mình là 25 Hoàng Quốc Việt",
+        "ship về 10 Lê Lợi Đà Nẵng",
+        "nhận ở số 5 Nguyễn Huệ",
+        "địa chỉ nhận hàng đây"
+      ]
+    },
+    {
+      "intent": "cancel_order",
+      "category": "sau bán",
+      "route": "handoff",
+      "priority": "high",
+      "answer_template": "Dạ, em đã ghi nhận yêu cầu hủy đơn. Nhân viên sẽ kiểm tra và xác nhận tình trạng đơn trước khi xử lý ạ. Anh/chị cho em mã đơn hoặc số điện thoại đã đặt hàng nhé.",
+      "examples": [
+        "mình muốn hủy đơn",
+        "không lấy nữa",
+        "hủy đơn giúp mình",
+        "cho mình bỏ đơn",
+        "mình đổi ý không mua nữa"
+      ]
+    },
+    {
+      "intent": "order_status",
+      "category": "sau bán",
+      "route": "handoff",
+      "priority": "normal",
+      "answer_template": "Dạ, em sẽ chuyển nhân viên kiểm tra trạng thái đơn. Anh/chị cho em mã đơn hàng nhé; không cần gửi lại thông tin cá nhân nếu đã có trong cuộc trò chuyện ạ.",
+      "examples": [
+        "đơn tôi đến đâu rồi",
+        "kiểm tra đơn hàng",
+        "đã gửi hàng chưa",
+        "đơn của mình đang ở đâu",
+        "tra cứu đơn giúp mình"
+      ]
+    },
+    {
+      "intent": "complaint",
+      "category": "chăm sóc",
+      "route": "handoff",
+      "priority": "high",
+      "answer_template": "Dạ, em xin ghi nhận phản ánh của anh/chị và chuyển ngay nhân viên phụ trách kiểm tra, phản hồi ạ.",
+      "examples": [
+        "tôi muốn khiếu nại",
+        "máy lỗi rồi",
+        "sản phẩm không đúng mô tả",
+        "shop giao sai máy",
+        "tôi cần phản ánh"
+      ]
+    },
+    {
+      "intent": "human_agent",
+      "category": "chăm sóc",
+      "route": "handoff",
+      "priority": "high",
+      "answer_template": "Dạ, em sẽ chuyển cuộc hội thoại để nhân viên hỗ trợ trực tiếp anh/chị ạ.",
+      "examples": [
+        "gặp nhân viên",
+        "cho mình gặp người thật",
+        "nhân viên tư vấn đâu",
+        "tôi muốn chat với người",
+        "gọi tư vấn viên"
+      ]
+    },
+    {
+      "intent": "privacy",
+      "category": "chăm sóc",
+      "route": "handoff",
+      "priority": "normal",
+      "answer_template": "Dạ, thông tin liên hệ và giao hàng cần được xử lý theo quy định bảo vệ dữ liệu của cửa hàng. Em sẽ chuyển nhân viên giải thích cụ thể về việc sử dụng và lưu trữ thông tin ạ.",
+      "examples": [
+        "shop dùng số điện thoại làm gì",
+        "thông tin của tôi có được bảo mật không",
+        "dữ liệu khách lưu ở đâu",
+        "có chia sẻ địa chỉ của tôi không",
+        "xóa thông tin cá nhân giúp mình"
+      ]
+    },
+    {
+      "intent": "unknown",
+      "category": "chăm sóc",
+      "route": "handoff",
+      "priority": "normal",
+      "answer_template": "Dạ, em chưa có thông tin đã xác nhận để trả lời chính xác. Em sẽ chuyển nhân viên hỗ trợ anh/chị ạ.",
+      "examples": [
+        "shop có bán phụ kiện không",
+        "có hỗ trợ cài phần mềm không",
+        "có thu máy cũ không",
+        "có giao quốc tế không",
+        "có sửa máy tại nhà không"
+      ]
+    }
+  ]
+}

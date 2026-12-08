@@ -1,0 +1,12 @@
+CAP NHAT QUY TRINH CHOT DON - CHATBOT PANCAKE
+
+1. Sao luu app.py hien tai.
+2. Giai nen app.py tu goi nay vao thu muc CHATBOT_CTY, thay file app.py cu.
+3. KHONG xoa .env, knowledge/products.csv hay knowledge/policies/chinh-sach.md hien tai cua ban.
+4. Mo terminal o CHATBOT_CTY va chay: python app.py
+5. Mo http://127.0.0.1:8787 va thu: hi -> 5 tr -> van phong -> chot Intel Core i3-6100U -> 0901234567 -> 12 Nguyen Trai, Ha Noi.
+
+Quy trinh: chot san pham -> doc truc tiep chinh sach trong knowledge/policies/*.md -> xin so dien thoai va dia chi -> ghi nhan yeu cau -> nhan vien xac nhan tao don.
+AUTO_SEND=false giu che do khong tu dong gui Pancake.
+File khong tu tao don Pancake, khong tu tru hang trong kho.
+Luu y: thong tin nhan hang co the duoc luu trong lich su hoi thoai tai data/bot.sqlite3; can bao ve may chu va quyen truy cap.

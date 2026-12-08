@@ -1,0 +1,19 @@
+BỘ FAQ CHO CHATBOT BÁN LAPTOP - PANCAKE
+
+Gồm 40 nhóm ý định (intent), 200 câu mẫu tiếng Việt.
+
+1. Chép faq_intents.json và faq_matcher.py vào thư mục CHATBOT_CTY/knowledge/faq/ (có thể đặt cả 2 cùng thư mục).
+2. faq_200_cau.csv là dữ liệu để mở trong Excel, chỉnh/sửa và bổ sung câu hỏi.
+3. faq_matcher.py có hàm classify(text) để phân loại. Chưa tự được nối vào app.py hiện có.
+4. Các route:
+   static = câu trả lời an toàn đã viết sẵn;
+   policy = tìm chính sách trong knowledge/policies/chinh-sach.md, không tự suy diễn;
+   catalog = truy vấn products.csv và ngữ cảnh, KHÔNG dùng câu trả lời cố định;
+   order = quy trình chốt đơn hiện có, ưu tiên lịch sử cuộc trò chuyện;
+   media = ảnh sản phẩm thực tế phải lấy thư viện đã xác nhận;
+   handoff = chuyển nhân viên.
+5. Không cho bot gửi các nội dung bảo hành/đổi trả/giao hàng nếu chưa có văn bản được duyệt.
+6. Không được dùng dữ liệu mẫu và giá/tồn kho giả lập để tự chốt đơn thật.
+7. Điều quan trọng: FAQ chỉ giúp NHẬN DIỆN ý định. Để dùng trực tiếp trong app.py phải tích hợp phân luồng từ classify() vào answer().
+
+Kiểm thử: python faq_matcher.py

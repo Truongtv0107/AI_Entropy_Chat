@@ -1,0 +1,201 @@
+﻿intent,category,route,priority,question,answer_template
+greeting,mở đầu,static,normal,xin chào,"Dạ, em chào anh/chị ạ! Anh/chị đang tìm laptop cho nhu cầu gì và ngân sách khoảng bao nhiêu ạ?"
+greeting,mở đầu,static,normal,hi shop,"Dạ, em chào anh/chị ạ! Anh/chị đang tìm laptop cho nhu cầu gì và ngân sách khoảng bao nhiêu ạ?"
+greeting,mở đầu,static,normal,alo shop,"Dạ, em chào anh/chị ạ! Anh/chị đang tìm laptop cho nhu cầu gì và ngân sách khoảng bao nhiêu ạ?"
+greeting,mở đầu,static,normal,chào em,"Dạ, em chào anh/chị ạ! Anh/chị đang tìm laptop cho nhu cầu gì và ngân sách khoảng bao nhiêu ạ?"
+greeting,mở đầu,static,normal,shop ơi,"Dạ, em chào anh/chị ạ! Anh/chị đang tìm laptop cho nhu cầu gì và ngân sách khoảng bao nhiêu ạ?"
+thanks,mở đầu,static,normal,cảm ơn shop,"Dạ, em cảm ơn anh/chị ạ. Khi cần tư vấn thêm, anh/chị cứ nhắn em nhé."
+thanks,mở đầu,static,normal,thank you,"Dạ, em cảm ơn anh/chị ạ. Khi cần tư vấn thêm, anh/chị cứ nhắn em nhé."
+thanks,mở đầu,static,normal,thanks em,"Dạ, em cảm ơn anh/chị ạ. Khi cần tư vấn thêm, anh/chị cứ nhắn em nhé."
+thanks,mở đầu,static,normal,ok cảm ơn,"Dạ, em cảm ơn anh/chị ạ. Khi cần tư vấn thêm, anh/chị cứ nhắn em nhé."
+thanks,mở đầu,static,normal,cảm ơn nhiều,"Dạ, em cảm ơn anh/chị ạ. Khi cần tư vấn thêm, anh/chị cứ nhắn em nhé."
+goodbye,mở đầu,static,normal,tạm biệt,"Dạ, em cảm ơn anh/chị đã quan tâm. Chúc anh/chị một ngày tốt lành ạ!"
+goodbye,mở đầu,static,normal,bye shop,"Dạ, em cảm ơn anh/chị đã quan tâm. Chúc anh/chị một ngày tốt lành ạ!"
+goodbye,mở đầu,static,normal,hẹn gặp lại,"Dạ, em cảm ơn anh/chị đã quan tâm. Chúc anh/chị một ngày tốt lành ạ!"
+goodbye,mở đầu,static,normal,thôi nhé,"Dạ, em cảm ơn anh/chị đã quan tâm. Chúc anh/chị một ngày tốt lành ạ!"
+goodbye,mở đầu,static,normal,mình đi đây,"Dạ, em cảm ơn anh/chị đã quan tâm. Chúc anh/chị một ngày tốt lành ạ!"
+consult_budget,tư vấn,catalog,normal,có máy 3 triệu không,
+consult_budget,tư vấn,catalog,normal,tầm 5tr có laptop nào,
+consult_budget,tư vấn,catalog,normal,ngân sách 7 triệu tư vấn giúp,
+consult_budget,tư vấn,catalog,normal,dưới 10tr mua máy gì,
+consult_budget,tư vấn,catalog,normal,máy khoảng 12 triệu,
+consult_office,tư vấn,catalog,normal,máy làm văn phòng,
+consult_office,tư vấn,catalog,normal,laptop dùng word excel,
+consult_office,tư vấn,catalog,normal,laptop kế toán,
+consult_office,tư vấn,catalog,normal,máy cho dân văn phòng,
+consult_office,tư vấn,catalog,normal,laptop làm việc cơ bản,
+consult_student,tư vấn,catalog,normal,laptop cho sinh viên,
+consult_student,tư vấn,catalog,normal,máy cho học sinh,
+consult_student,tư vấn,catalog,normal,laptop học online,
+consult_student,tư vấn,catalog,normal,máy học zoom,
+consult_student,tư vấn,catalog,normal,laptop cho con đi học,
+consult_programming,tư vấn,catalog,normal,máy học lập trình,
+consult_programming,tư vấn,catalog,normal,laptop để code,
+consult_programming,tư vấn,catalog,normal,máy cho dev,
+consult_programming,tư vấn,catalog,normal,laptop chạy vscode,
+consult_programming,tư vấn,catalog,normal,máy học công nghệ thông tin,
+consult_design,tư vấn,catalog,normal,máy thiết kế đồ họa,
+consult_design,tư vấn,catalog,normal,laptop chạy photoshop,
+consult_design,tư vấn,catalog,normal,máy chạy autocad,
+consult_design,tư vấn,catalog,normal,laptop dựng video,
+consult_design,tư vấn,catalog,normal,máy chạy illustrator,
+consult_gaming,tư vấn,catalog,normal,máy chơi game,
+consult_gaming,tư vấn,catalog,normal,laptop chơi valorant,
+consult_gaming,tư vấn,catalog,normal,máy chơi liên minh,
+consult_gaming,tư vấn,catalog,normal,laptop chơi fc online,
+consult_gaming,tư vấn,catalog,normal,máy chạy pubg,
+consult_low_price,tư vấn,catalog,normal,máy rẻ nhất,
+consult_low_price,tư vấn,catalog,normal,laptop giá thấp nhất,
+consult_low_price,tư vấn,catalog,normal,có máy giá rẻ không,
+consult_low_price,tư vấn,catalog,normal,mẫu nào tiết kiệm nhất,
+consult_low_price,tư vấn,catalog,normal,cần máy càng rẻ càng tốt,
+price_check,sản phẩm,catalog,normal,con này bao nhiêu tiền,
+price_check,sản phẩm,catalog,normal,giá mã LAP-005,
+price_check,sản phẩm,catalog,normal,máy i3 6100u giá bao nhiêu,
+price_check,sản phẩm,catalog,normal,cho xin giá laptop này,
+price_check,sản phẩm,catalog,normal,giá chốt là bao nhiêu,
+stock_check,sản phẩm,catalog,normal,máy này còn hàng không,
+stock_check,sản phẩm,catalog,normal,còn LAP-005 không,
+stock_check,sản phẩm,catalog,normal,còn sẵn mấy chiếc,
+stock_check,sản phẩm,catalog,normal,shop còn con i5 này chứ,
+stock_check,sản phẩm,catalog,normal,máy đó còn tồn không,
+specification,sản phẩm,catalog,normal,cho mình xem cấu hình,
+specification,sản phẩm,catalog,normal,máy này ram bao nhiêu,
+specification,sản phẩm,catalog,normal,ổ cứng máy này mấy gb,
+specification,sản phẩm,catalog,normal,cpu con này là gì,
+specification,sản phẩm,catalog,normal,gpu laptop này ra sao,
+availability_other,sản phẩm,catalog,normal,còn màu khác không,
+availability_other,sản phẩm,catalog,normal,có máy cấu hình tương tự không,
+availability_other,sản phẩm,catalog,normal,có bản ram 16g không,
+availability_other,sản phẩm,catalog,normal,có ổ 512 không,
+availability_other,sản phẩm,catalog,normal,có mẫu khác không,
+photos,sản phẩm,media,normal,gửi ảnh máy,
+photos,sản phẩm,media,normal,cho xem hình thật,
+photos,sản phẩm,media,normal,có ảnh laptop này không,
+photos,sản phẩm,media,normal,gửi vài tấm ảnh,
+photos,sản phẩm,media,normal,cho mình xem video máy,
+condition,sản phẩm,handoff,normal,máy mới hay cũ,"Dạ, tình trạng thực tế của máy cần nhân viên kiểm tra theo đúng mã và số máy. Anh/chị cho em xin mã sản phẩm để em chuyển kiểm tra ạ."
+condition,sản phẩm,handoff,normal,máy có bị lỗi gì không,"Dạ, tình trạng thực tế của máy cần nhân viên kiểm tra theo đúng mã và số máy. Anh/chị cho em xin mã sản phẩm để em chuyển kiểm tra ạ."
+condition,sản phẩm,handoff,normal,pin còn bao nhiêu phần trăm,"Dạ, tình trạng thực tế của máy cần nhân viên kiểm tra theo đúng mã và số máy. Anh/chị cho em xin mã sản phẩm để em chuyển kiểm tra ạ."
+condition,sản phẩm,handoff,normal,ngoại hình có xước không,"Dạ, tình trạng thực tế của máy cần nhân viên kiểm tra theo đúng mã và số máy. Anh/chị cho em xin mã sản phẩm để em chuyển kiểm tra ạ."
+condition,sản phẩm,handoff,normal,máy có zin không,"Dạ, tình trạng thực tế của máy cần nhân viên kiểm tra theo đúng mã và số máy. Anh/chị cho em xin mã sản phẩm để em chuyển kiểm tra ạ."
+compare_models,sản phẩm,catalog,normal,so sánh hai máy,
+compare_models,sản phẩm,catalog,normal,con nào mạnh hơn,
+compare_models,sản phẩm,catalog,normal,i3 với i5 nên chọn gì,
+compare_models,sản phẩm,catalog,normal,so sánh LAP-003 và LAP-005,
+compare_models,sản phẩm,catalog,normal,máy nào đáng mua hơn,
+performance,sản phẩm,handoff,normal,máy này chơi game mượt không,"Dạ, để đánh giá máy chạy được phần mềm hoặc game cụ thể, anh/chị cho em tên phần mềm/game, phiên bản và mã máy ạ. Em sẽ chuyển kiểm tra khi chưa có dữ liệu xác nhận."
+performance,sản phẩm,handoff,normal,có chạy được autocad không,"Dạ, để đánh giá máy chạy được phần mềm hoặc game cụ thể, anh/chị cho em tên phần mềm/game, phiên bản và mã máy ạ. Em sẽ chuyển kiểm tra khi chưa có dữ liệu xác nhận."
+performance,sản phẩm,handoff,normal,laptop này dựng phim được không,"Dạ, để đánh giá máy chạy được phần mềm hoặc game cụ thể, anh/chị cho em tên phần mềm/game, phiên bản và mã máy ạ. Em sẽ chuyển kiểm tra khi chưa có dữ liệu xác nhận."
+performance,sản phẩm,handoff,normal,con này chiến valorant ổn chứ,"Dạ, để đánh giá máy chạy được phần mềm hoặc game cụ thể, anh/chị cho em tên phần mềm/game, phiên bản và mã máy ạ. Em sẽ chuyển kiểm tra khi chưa có dữ liệu xác nhận."
+performance,sản phẩm,handoff,normal,máy có bị giật lag không,"Dạ, để đánh giá máy chạy được phần mềm hoặc game cụ thể, anh/chị cho em tên phần mềm/game, phiên bản và mã máy ạ. Em sẽ chuyển kiểm tra khi chưa có dữ liệu xác nhận."
+warranty,chính sách,policy,normal,bảo hành bao lâu,
+warranty,chính sách,policy,normal,bảo hành thế nào,
+warranty,chính sách,policy,normal,máy có bảo hành không,
+warranty,chính sách,policy,normal,thời hạn bảo hành mấy tháng,
+warranty,chính sách,policy,normal,bên mình bảo hành gì,
+warranty_scope,chính sách,policy,normal,bảo hành pin không,
+warranty_scope,chính sách,policy,normal,bảo hành màn hình không,
+warranty_scope,chính sách,policy,normal,bảo hành main không,
+warranty_scope,chính sách,policy,normal,lỗi nào được bảo hành,
+warranty_scope,chính sách,policy,normal,bảo hành gồm những gì,
+returns,chính sách,policy,normal,có đổi trả không,
+returns,chính sách,policy,normal,đổi máy trong mấy ngày,
+returns,chính sách,policy,normal,không ưng có trả được không,
+returns,chính sách,policy,normal,chính sách đổi trả ra sao,
+returns,chính sách,policy,normal,máy lỗi có đổi được không,
+shipping,chính sách,policy,normal,có giao hàng không,
+shipping,chính sách,policy,normal,shop có ship tỉnh không,
+shipping,chính sách,policy,normal,ship về Hà Nội được không,
+shipping,chính sách,policy,normal,có giao tận nơi không,
+shipping,chính sách,policy,normal,shop giao qua đơn vị nào,
+shipping_fee,chính sách,policy,normal,phí ship bao nhiêu,
+shipping_fee,chính sách,policy,normal,giao hàng có mất phí không,
+shipping_fee,chính sách,policy,normal,ship về tỉnh hết bao nhiêu,
+shipping_fee,chính sách,policy,normal,có freeship không,
+shipping_fee,chính sách,policy,normal,tiền vận chuyển tính sao,
+shipping_time,chính sách,policy,normal,giao trong mấy ngày,
+shipping_time,chính sách,policy,normal,bao lâu nhận được máy,
+shipping_time,chính sách,policy,normal,khi nào có hàng,
+shipping_time,chính sách,policy,normal,ship mất mấy hôm,
+shipping_time,chính sách,policy,normal,đặt hôm nay mai nhận được không,
+payment,chính sách,policy,normal,thanh toán như nào,
+payment,chính sách,policy,normal,có thanh toán khi nhận hàng không,
+payment,chính sách,policy,normal,được chuyển khoản không,
+payment,chính sách,policy,normal,có nhận tiền mặt không,
+payment,chính sách,policy,normal,hình thức thanh toán,
+installments,chính sách,policy,normal,có trả góp không,
+installments,chính sách,policy,normal,mua trả góp được chứ,
+installments,chính sách,policy,normal,trả góp cần giấy tờ gì,
+installments,chính sách,policy,normal,lãi suất trả góp bao nhiêu,
+installments,chính sách,policy,normal,có hỗ trợ trả góp 0 phần trăm không,
+deposit,chính sách,policy,normal,có cần cọc không,
+deposit,chính sách,policy,normal,đặt cọc bao nhiêu,
+deposit,chính sách,policy,normal,không cọc có giao không,
+deposit,chính sách,policy,normal,tiền cọc có hoàn không,
+deposit,chính sách,policy,normal,cọc giữ máy thế nào,
+promotion,chính sách,policy,normal,có giảm giá không,
+promotion,chính sách,policy,normal,đang khuyến mãi gì,
+promotion,chính sách,policy,normal,có ưu đãi sinh viên không,
+promotion,chính sách,policy,normal,có tặng chuột không,
+promotion,chính sách,policy,normal,có giảm thêm không,
+invoice,chính sách,policy,normal,có xuất hóa đơn không,
+invoice,chính sách,policy,normal,xuất hóa đơn VAT được không,
+invoice,chính sách,policy,normal,có phiếu mua hàng không,
+invoice,chính sách,policy,normal,có hóa đơn điện tử không,
+invoice,chính sách,policy,normal,mua công ty có hóa đơn chứ,
+store_address,cửa hàng,handoff,normal,shop ở đâu,"Dạ, địa chỉ cửa hàng chưa được xác nhận trong dữ liệu chatbot. Em sẽ chuyển nhân viên gửi thông tin chính xác cho anh/chị ạ."
+store_address,cửa hàng,handoff,normal,địa chỉ cửa hàng,"Dạ, địa chỉ cửa hàng chưa được xác nhận trong dữ liệu chatbot. Em sẽ chuyển nhân viên gửi thông tin chính xác cho anh/chị ạ."
+store_address,cửa hàng,handoff,normal,mình tới xem máy ở đâu,"Dạ, địa chỉ cửa hàng chưa được xác nhận trong dữ liệu chatbot. Em sẽ chuyển nhân viên gửi thông tin chính xác cho anh/chị ạ."
+store_address,cửa hàng,handoff,normal,cửa hàng tại Hà Nội à,"Dạ, địa chỉ cửa hàng chưa được xác nhận trong dữ liệu chatbot. Em sẽ chuyển nhân viên gửi thông tin chính xác cho anh/chị ạ."
+store_address,cửa hàng,handoff,normal,cho xin địa chỉ shop,"Dạ, địa chỉ cửa hàng chưa được xác nhận trong dữ liệu chatbot. Em sẽ chuyển nhân viên gửi thông tin chính xác cho anh/chị ạ."
+opening_hours,cửa hàng,handoff,normal,mấy giờ mở cửa,"Dạ, thời gian mở cửa chưa được cập nhật trong dữ liệu chatbot. Em sẽ chuyển nhân viên xác nhận giúp anh/chị ạ."
+opening_hours,cửa hàng,handoff,normal,shop làm đến mấy giờ,"Dạ, thời gian mở cửa chưa được cập nhật trong dữ liệu chatbot. Em sẽ chuyển nhân viên xác nhận giúp anh/chị ạ."
+opening_hours,cửa hàng,handoff,normal,chủ nhật có mở không,"Dạ, thời gian mở cửa chưa được cập nhật trong dữ liệu chatbot. Em sẽ chuyển nhân viên xác nhận giúp anh/chị ạ."
+opening_hours,cửa hàng,handoff,normal,giờ hoạt động là gì,"Dạ, thời gian mở cửa chưa được cập nhật trong dữ liệu chatbot. Em sẽ chuyển nhân viên xác nhận giúp anh/chị ạ."
+opening_hours,cửa hàng,handoff,normal,tối có bán không,"Dạ, thời gian mở cửa chưa được cập nhật trong dữ liệu chatbot. Em sẽ chuyển nhân viên xác nhận giúp anh/chị ạ."
+place_order,chốt đơn,order,normal,mình chốt máy này,
+place_order,chốt đơn,order,normal,lấy con LAP-005,
+place_order,chốt đơn,order,normal,lên đơn giúp mình,
+place_order,chốt đơn,order,normal,mình mua i3 6100u,
+place_order,chốt đơn,order,normal,chốt đơn luôn,
+give_phone,chốt đơn,order,normal,số điện thoại của mình là 0901234567,
+give_phone,chốt đơn,order,normal,sđt nhận hàng 0912345678,
+give_phone,chốt đơn,order,normal,liên hệ số 0987654321,
+give_phone,chốt đơn,order,normal,gọi tôi qua 0934567890,
+give_phone,chốt đơn,order,normal,đây là số của mình 0971234567,
+give_address,chốt đơn,order,normal,giao về 12 Nguyễn Trãi Hà Nội,
+give_address,chốt đơn,order,normal,địa chỉ nhà mình là 25 Hoàng Quốc Việt,
+give_address,chốt đơn,order,normal,ship về 10 Lê Lợi Đà Nẵng,
+give_address,chốt đơn,order,normal,nhận ở số 5 Nguyễn Huệ,
+give_address,chốt đơn,order,normal,địa chỉ nhận hàng đây,
+cancel_order,sau bán,handoff,high,mình muốn hủy đơn,"Dạ, em đã ghi nhận yêu cầu hủy đơn. Nhân viên sẽ kiểm tra và xác nhận tình trạng đơn trước khi xử lý ạ. Anh/chị cho em mã đơn hoặc số điện thoại đã đặt hàng nhé."
+cancel_order,sau bán,handoff,high,không lấy nữa,"Dạ, em đã ghi nhận yêu cầu hủy đơn. Nhân viên sẽ kiểm tra và xác nhận tình trạng đơn trước khi xử lý ạ. Anh/chị cho em mã đơn hoặc số điện thoại đã đặt hàng nhé."
+cancel_order,sau bán,handoff,high,hủy đơn giúp mình,"Dạ, em đã ghi nhận yêu cầu hủy đơn. Nhân viên sẽ kiểm tra và xác nhận tình trạng đơn trước khi xử lý ạ. Anh/chị cho em mã đơn hoặc số điện thoại đã đặt hàng nhé."
+cancel_order,sau bán,handoff,high,cho mình bỏ đơn,"Dạ, em đã ghi nhận yêu cầu hủy đơn. Nhân viên sẽ kiểm tra và xác nhận tình trạng đơn trước khi xử lý ạ. Anh/chị cho em mã đơn hoặc số điện thoại đã đặt hàng nhé."
+cancel_order,sau bán,handoff,high,mình đổi ý không mua nữa,"Dạ, em đã ghi nhận yêu cầu hủy đơn. Nhân viên sẽ kiểm tra và xác nhận tình trạng đơn trước khi xử lý ạ. Anh/chị cho em mã đơn hoặc số điện thoại đã đặt hàng nhé."
+order_status,sau bán,handoff,normal,đơn tôi đến đâu rồi,"Dạ, em sẽ chuyển nhân viên kiểm tra trạng thái đơn. Anh/chị cho em mã đơn hàng nhé; không cần gửi lại thông tin cá nhân nếu đã có trong cuộc trò chuyện ạ."
+order_status,sau bán,handoff,normal,kiểm tra đơn hàng,"Dạ, em sẽ chuyển nhân viên kiểm tra trạng thái đơn. Anh/chị cho em mã đơn hàng nhé; không cần gửi lại thông tin cá nhân nếu đã có trong cuộc trò chuyện ạ."
+order_status,sau bán,handoff,normal,đã gửi hàng chưa,"Dạ, em sẽ chuyển nhân viên kiểm tra trạng thái đơn. Anh/chị cho em mã đơn hàng nhé; không cần gửi lại thông tin cá nhân nếu đã có trong cuộc trò chuyện ạ."
+order_status,sau bán,handoff,normal,đơn của mình đang ở đâu,"Dạ, em sẽ chuyển nhân viên kiểm tra trạng thái đơn. Anh/chị cho em mã đơn hàng nhé; không cần gửi lại thông tin cá nhân nếu đã có trong cuộc trò chuyện ạ."
+order_status,sau bán,handoff,normal,tra cứu đơn giúp mình,"Dạ, em sẽ chuyển nhân viên kiểm tra trạng thái đơn. Anh/chị cho em mã đơn hàng nhé; không cần gửi lại thông tin cá nhân nếu đã có trong cuộc trò chuyện ạ."
+complaint,chăm sóc,handoff,high,tôi muốn khiếu nại,"Dạ, em xin ghi nhận phản ánh của anh/chị và chuyển ngay nhân viên phụ trách kiểm tra, phản hồi ạ."
+complaint,chăm sóc,handoff,high,máy lỗi rồi,"Dạ, em xin ghi nhận phản ánh của anh/chị và chuyển ngay nhân viên phụ trách kiểm tra, phản hồi ạ."
+complaint,chăm sóc,handoff,high,sản phẩm không đúng mô tả,"Dạ, em xin ghi nhận phản ánh của anh/chị và chuyển ngay nhân viên phụ trách kiểm tra, phản hồi ạ."
+complaint,chăm sóc,handoff,high,shop giao sai máy,"Dạ, em xin ghi nhận phản ánh của anh/chị và chuyển ngay nhân viên phụ trách kiểm tra, phản hồi ạ."
+complaint,chăm sóc,handoff,high,tôi cần phản ánh,"Dạ, em xin ghi nhận phản ánh của anh/chị và chuyển ngay nhân viên phụ trách kiểm tra, phản hồi ạ."
+human_agent,chăm sóc,handoff,high,gặp nhân viên,"Dạ, em sẽ chuyển cuộc hội thoại để nhân viên hỗ trợ trực tiếp anh/chị ạ."
+human_agent,chăm sóc,handoff,high,cho mình gặp người thật,"Dạ, em sẽ chuyển cuộc hội thoại để nhân viên hỗ trợ trực tiếp anh/chị ạ."
+human_agent,chăm sóc,handoff,high,nhân viên tư vấn đâu,"Dạ, em sẽ chuyển cuộc hội thoại để nhân viên hỗ trợ trực tiếp anh/chị ạ."
+human_agent,chăm sóc,handoff,high,tôi muốn chat với người,"Dạ, em sẽ chuyển cuộc hội thoại để nhân viên hỗ trợ trực tiếp anh/chị ạ."
+human_agent,chăm sóc,handoff,high,gọi tư vấn viên,"Dạ, em sẽ chuyển cuộc hội thoại để nhân viên hỗ trợ trực tiếp anh/chị ạ."
+privacy,chăm sóc,handoff,normal,shop dùng số điện thoại làm gì,"Dạ, thông tin liên hệ và giao hàng cần được xử lý theo quy định bảo vệ dữ liệu của cửa hàng. Em sẽ chuyển nhân viên giải thích cụ thể về việc sử dụng và lưu trữ thông tin ạ."
+privacy,chăm sóc,handoff,normal,thông tin của tôi có được bảo mật không,"Dạ, thông tin liên hệ và giao hàng cần được xử lý theo quy định bảo vệ dữ liệu của cửa hàng. Em sẽ chuyển nhân viên giải thích cụ thể về việc sử dụng và lưu trữ thông tin ạ."
+privacy,chăm sóc,handoff,normal,dữ liệu khách lưu ở đâu,"Dạ, thông tin liên hệ và giao hàng cần được xử lý theo quy định bảo vệ dữ liệu của cửa hàng. Em sẽ chuyển nhân viên giải thích cụ thể về việc sử dụng và lưu trữ thông tin ạ."
+privacy,chăm sóc,handoff,normal,có chia sẻ địa chỉ của tôi không,"Dạ, thông tin liên hệ và giao hàng cần được xử lý theo quy định bảo vệ dữ liệu của cửa hàng. Em sẽ chuyển nhân viên giải thích cụ thể về việc sử dụng và lưu trữ thông tin ạ."
+privacy,chăm sóc,handoff,normal,xóa thông tin cá nhân giúp mình,"Dạ, thông tin liên hệ và giao hàng cần được xử lý theo quy định bảo vệ dữ liệu của cửa hàng. Em sẽ chuyển nhân viên giải thích cụ thể về việc sử dụng và lưu trữ thông tin ạ."
+unknown,chăm sóc,handoff,normal,shop có bán phụ kiện không,"Dạ, em chưa có thông tin đã xác nhận để trả lời chính xác. Em sẽ chuyển nhân viên hỗ trợ anh/chị ạ."
+unknown,chăm sóc,handoff,normal,có hỗ trợ cài phần mềm không,"Dạ, em chưa có thông tin đã xác nhận để trả lời chính xác. Em sẽ chuyển nhân viên hỗ trợ anh/chị ạ."
+unknown,chăm sóc,handoff,normal,có thu máy cũ không,"Dạ, em chưa có thông tin đã xác nhận để trả lời chính xác. Em sẽ chuyển nhân viên hỗ trợ anh/chị ạ."
+unknown,chăm sóc,handoff,normal,có giao quốc tế không,"Dạ, em chưa có thông tin đã xác nhận để trả lời chính xác. Em sẽ chuyển nhân viên hỗ trợ anh/chị ạ."
+unknown,chăm sóc,handoff,normal,có sửa máy tại nhà không,"Dạ, em chưa có thông tin đã xác nhận để trả lời chính xác. Em sẽ chuyển nhân viên hỗ trợ anh/chị ạ."

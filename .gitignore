@@ -1,0 +1,16 @@
+.env
+data/
+__pycache__/
+*.py[cod]
+.DS_Store
+logs/*.log
+launcher-error.log
+.pytest_cache/
+.coverage
+.artifact_build/
+*.sqlite3*
+*.xlsx
+*.log
+*.bak*
+.env.*
+!.env.example
